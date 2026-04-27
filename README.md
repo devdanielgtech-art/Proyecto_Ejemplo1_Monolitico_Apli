@@ -5,4 +5,7 @@ SE TRABAJO EN SQL SERVER
 
 <img width="624" height="421" alt="image" src="https://github.com/user-attachments/assets/1440a818-afd3-4101-bd3b-d78203f65aff" />
 
+<img width="624" height="508" alt="image" src="https://github.com/user-attachments/assets/91e1a98d-2804-41cb-becc-0be76485f7c5" />
+
+
 
